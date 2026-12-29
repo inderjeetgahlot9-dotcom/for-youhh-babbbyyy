@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090507" />
+  <meta name="description" content="A little universe made of roses, golden lights and endless love." />
+  <title>For Youhh Babbbyyy 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div><div class="vignette"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="stage">
+    <div class="topline"><span> A LITTLE SOMETHING, MADE WITH LOVE</span><span class="tiny-heart">♥</span></div>
+    <section class="intro" id="intro">
+      <p class="eyebrow">A tiny surprise awaits</p>
+      <h1>Something <i>for you.</i></h1>
+      <p class="sub">Take a little moment. This one is yours.</p>
+      <button class="gift-button" id="openGift" aria-label="Open your surprise">
+        <span class="gift-halo"></span><span class="gift-box"><span class="gift-lid"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span><span class="gift-bow">⌁</span></span>
+        <span class="gift-caption">tap to unwrap</span>
+      </button>
+      <p class="hint">with a little bit of magic <span>✧</span></p>
+    </section>
+
+    <section class="reveal" id="reveal" aria-hidden="true">
+      <p class="eyebrow reveal-eyebrow">A hundred little reasons to smile</p>
+      <div class="heart-wrap"><div class="heart-glow"></div><div class="rose-heart" id="roseHeart"></div></div>
+      <div class="final-message" id="finalMessage"><span class="script">for youhh babbbyyy</span><span class="pink-heart">💗</span></div>
+      <p class="final-sub">if I could wrap a feeling, it would look a little like this.</p>
+      <button class="note-button" id="noteButton">a little note <span>✧</span></button>
+    </section>
+    <div class="note-modal" id="noteModal" aria-hidden="true"><div class="note-card"><span class="note-spark">✧</span><p class="note-kicker">JUST A LITTLE REMINDER</p><p class="note-copy">You make ordinary moments feel a little more magical.</p><button id="closeNote">keep this close ♥</button></div></div>
+    <div class="music-status" id="musicStatus"><span class="equalizer"><i></i><i></i><i></i></span><span>Snowman · Sia</span></div>
+    <audio id="song" preload="auto" src="assets/snowman.mp3"></audio>
+    <footer>MADE OF LITTLE THINGS & A LOT OF HEART <span>♡</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
